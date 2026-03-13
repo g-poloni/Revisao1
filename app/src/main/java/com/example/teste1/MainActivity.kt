@@ -24,7 +24,7 @@ class MainActivity : AppCompatActivity() {
             val login = binding.inputLogin.text.toString().trim()
             val senha = binding.inputPassword.text.toString().trim()
 
-            if (login == "alvaro" && senha == "1234"){
+            if (login == "gpoloni" && senha == "password"){
                 val intent = Intent(this, MainActivity2::class.java)
                 intent.putExtra("LOGIN_USUARIO", login)
                 startActivity(intent)
